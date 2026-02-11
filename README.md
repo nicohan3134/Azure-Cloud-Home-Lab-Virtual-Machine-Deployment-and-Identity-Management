@@ -97,19 +97,3 @@ az group list
 az vm list  sd
 
 
-
-<img width="960" height="417" alt="az homepage" src="https://github.com/user-attachments/assets/c44a67cc-b6be-4bf9-b469-9e20e2f35390" />
-
-<img width="959" height="415" alt="az rg " src="https://github.com/user-attachments/assets/d0b282d9-5896-4d57-b643-8d7d3180d1d0" />
-
-<img width="960" height="380" alt="az vnet" src="https://github.com/user-attachments/assets/03c173e7-9caa-4dc5-a9ac-74af3c147c31" />
-<img width="960" height="509" alt="az cli 2" src="https://github.com/user-attachments/assets/4254dfb6-a1a1-4f0f-8313-1a7c2770d328" />
-
-
-<img width="960" height="509" alt="az cli 3" src="https://github.com/user-attachments/assets/f2676944-2cab-4a20-b424-e3c3a10b141a" />
-
-<img width="960" height="511" alt="az cli 4" src="https://github.com/user-attachments/assets/c7be9453-a865-4c46-8432-830bf2c0efe8" />
-
-<img width="959" height="509" alt="azure cli 1" src="https://github.com/user-attachments/assets/8604e934-4cfe-4b89-9a31-8540a89f41d3" />
-
-
